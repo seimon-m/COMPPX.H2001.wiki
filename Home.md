@@ -2,10 +2,10 @@
 
 There are two sub-pages:
 
-## inspiration
+## [inspiration](https://github.com/seimon-m/COMPPX.H2001/wiki/inspiration)
 A list with projects and artists which inspired us.
 
-## resources
+## [resources](https://github.com/seimon-m/COMPPX.H2001/wiki/resources)
 A list with all the resources we used from others. Most of them are Colabs.
 
 
