@@ -1,5 +1,3 @@
-# inspiration
-
 https://mlart.co/
 
 https://www.artbreeder.com/
