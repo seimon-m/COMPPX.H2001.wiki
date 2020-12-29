@@ -1,13 +1,11 @@
-# Welcome to the COMPPX.H2001 wiki!
+# Welcome to the Computer Perception Extended wiki!
 
-We have some different sub-pages:
+There are two sub-pages:
 
 ## inspiration
 A list with projects and artists which inspired us.
 
 ## resources
-A list with all the resources with used from others. Most of them are Colabs.
+A list with all the resources we used from others. Most of them are Colabs.
 
-## random
-Everything else.
 
